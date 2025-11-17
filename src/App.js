@@ -1,11 +1,12 @@
+import React from 'react'
+import Card from './Card.jsx'
 
-function App() {
+const App = () => {
   return (
-    <div className="App">
-     
-     <h1>anol kumar</h1>
+    <div>
+      <Card/>
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
